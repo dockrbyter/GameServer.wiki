@@ -119,6 +119,9 @@ chown -R "steam:steam" "/home/steam/server"
 ### Edit the start script
 And now edit the uppercase part according to your desired games wiki page -RTFM. Save your start script in the same directory as your dockerfile.  
 
-### That's all
+### Docker build / Docker run
 Now you're ready to run the docker build command in the directory where you saved your dockerfile and start script. After that you may have to run and rebuild it a few times until everything is working fine.  
+`docker build -t winsteamcmd . `  
+`docker run -it YOURCONTAINERNAME `  
+
 Have fun and good luck with your images! ⚓📄🧬  
