@@ -18,3 +18,6 @@ If you don't feel ready for that, here some "Enytrpoints":
 * https://www.youtube.com/channel/UC9x0AN7BWHpCDHSm9NiJFJQ
 * https://www.youtube.com/channel/UCOk-gHyjcWZNj3Br4oxwh0A
 * https://www.youtube.com/channel/UCP7WmQ_U4GB3K51Od9QvM0w
+
+## Your own style
+Don't be afraid to do the things on your own way! I cloud you just show how some things could be achieved. That doesn't mean that this is the only way. You don't have to use the ports I am using. Most times I use Docker run for single containers, but if you prefer Docker compose, feel free! And so on...
