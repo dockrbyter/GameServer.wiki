@@ -9,7 +9,7 @@ There are some basics you have to know if you want to use this content. So you s
 * ⚙️ Setup your admin environment
 
 ### External Links
-If you don't feel ready for that, here some "Enytrpoints":
+If you don't feel ready for that, here some "enytrpoints":
 * https://docs.docker.com/engine/install/
 * https://ubuntu.com/tutorials/install-ubuntu-server#1-overview
 * https://docs.microsoft.com/en-us/powershell/
