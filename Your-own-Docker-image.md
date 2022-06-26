@@ -85,7 +85,7 @@ CMD [ "./STARTSCRIPT.sh" ]
 ```
 
 #### Edit the uppercase letters
-Now compare the original with the cleaned template. You will see that the file is now much smaler and there some things in uppercase. Read the instructions of your desired game which diretories and ports it needs and adjust your dockerfile like that.
+Now compare the original with the cleaned template. You will see that the file is much smaller now and that some things are in uppercase. Read the instructions of your desired game which diretories and ports it needs and adjust your dockerfile like that.
 
 ### Start script
 A game server needs some parameters to start up. The most common way to start to pass this parameters to the binary is to use a start script. So let's take my [Satisfactory start script](https://github.com/thelamescriptkiddiemax/GameServer/blob/master/Docker/Linux/Satisfactory/startfactory.sh) as template.
@@ -120,7 +120,7 @@ chown -R "steam:steam" "/home/steam/server"
 And now edit the uppercase part according to your desired games wiki page -RTFM. Save your start script in the same directory as your dockerfile.  
 
 ### Docker build / Docker run
-Now you're ready to run the docker build command in the directory where you saved your dockerfile and start script. After that you may have to run and rebuild it a few times until everything is working fine.  
+Now you're ready to run the docker build command from the directory where you saved your dockerfile and start script. After that you may have to run and rebuild it a few times until everything is working fine.  
 `docker build -t winsteamcmd . `  
 `docker run -it YOURCONTAINERNAME `  
 
