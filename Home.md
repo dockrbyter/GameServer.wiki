@@ -1,1 +1,3 @@
-Welcome to the GameServer wiki!
+**GameServer Wiki**
+⚙️⚙️⚙️
+General information about how to use this content. 
