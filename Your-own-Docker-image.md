@@ -15,7 +15,7 @@ It's always nice to start from a template. So let's use my [Satisfactory Dockerf
 
 `wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/dockerfile -outfile dockerfile`  
 
-### Template
+#### Template
 ```
 # Satisfactory Dedicated Server
 #
@@ -55,7 +55,7 @@ EXPOSE 15777/udp 15000/udp 7779/udp
 CMD [ "./startfactory.sh" ]
 ```
 
-### Cleanup
+#### Cleanup
 Remove all things you don't need from the template.  
 
 ```
@@ -84,7 +84,7 @@ EXPOSE PORT1/PROTOCOL PORT2/PROTOCOL PORT3/PROTOCOL
 CMD [ "./STARTSCRIPT.sh" ]
 ```
 
-### Edit the uppercase letters
+#### Edit the uppercase letters
 Now compare the original with the cleaned template. You will see that the file is now much smaler and there some things in uppercase. Read the instructions of your desired game which diretories and ports it needs and adjust your dockerfile like that.
 
 ### Start script
@@ -92,7 +92,7 @@ A game server needs some parameters to start up. The most common way to start to
 
 `wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/startfactory.sh -outfile startfactory.sh`  
 
-### Start script template
+#### Start script template
 ```
 #!/bin/bash
 
@@ -116,7 +116,7 @@ chown -R "steam:steam" "/home/steam/server"
 /home/steam/server/PATH/TO/BINARY -PARAMETER1 -PARAMETER2 -PARAMETER3
 ```  
 
-### Edit the start script
+#### Edit the start script
 And now edit the uppercase part according to your desired games wiki page -RTFM. Save your start script in the same directory as your dockerfile.  
 
 ### Docker build / Docker run
