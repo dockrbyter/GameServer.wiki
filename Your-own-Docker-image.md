@@ -7,7 +7,7 @@
 * 🧬 [GitHub Page](https://hub.docker.com/r/dockrbyter/steamcmd) 🧬
 * ⚓ [Docker Hub Page](https://hub.docker.com/r/dockrbyter/steamcmd) ⚓
 
-## Preparations ⚙️🪛🔧💻
+### Preparations ⚙️🪛🔧💻
 You will need a computer where you could work on your image. It should have an IDE like VScode installed and you will also need a place to test your image. This could be any Linux machine or on your local computer with Docker Desktop. Last you need the game ID of the game you want to dockerize. Additional you should have a place where you can store your code and image like accounts for GitHub and Docker Hub.  
 
 ### Get a template
