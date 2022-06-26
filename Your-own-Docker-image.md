@@ -104,7 +104,7 @@ chown -R "steam:steam" "/home/steam/server"
 /home/steam/server/FactoryServer.sh -multihome=0.0.0.0 -Port=7779
 ```
 
-### Clean the start script
+#### Clean the start script
 ```  
 #!/bin/bash
 
