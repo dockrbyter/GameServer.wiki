@@ -13,7 +13,9 @@ You will need a computer where you could work on your image. It should have an I
 ### Get a template
 It's always nice to start from a template. So let's use my [Satisfactory Dockerfile](https://github.com/thelamescriptkiddiemax/GameServer/tree/master/Docker/Linux/Satisfactory).
 
-`wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/dockerfile -outfile dockerfile`  
+```
+wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/dockerfile -outfile dockerfile
+```
 
 #### Template
 ```
