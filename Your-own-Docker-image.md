@@ -90,7 +90,9 @@ Now compare the original with the cleaned template. You will see that the file i
 ### Start script
 A game server needs some parameters to start up. The most common way to start to pass this parameters to the binary is to use a start script. So let's take my [Satisfactory start script](https://github.com/thelamescriptkiddiemax/GameServer/blob/master/Docker/Linux/Satisfactory/startfactory.sh) as template.
 
-`wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/startfactory.sh -outfile startfactory.sh`  
+```
+wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/startfactory.sh -outfile startfactory.sh
+```
 
 #### Start script template
 ```
