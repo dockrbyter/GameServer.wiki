@@ -90,7 +90,7 @@ CMD [ "./STARTSCRIPT.sh" ]
 Now compare the original with the cleaned template. You will see that the file is much smaller now and that some things are in uppercase. Read the instructions of your desired game which diretories and ports it needs and adjust your dockerfile like that.
 
 ### Start script
-A game server needs some parameters to start up. The most common way to start to pass this parameters to the binary is to use a start script. So let's take my [Satisfactory start script](https://github.com/thelamescriptkiddiemax/GameServer/blob/master/Docker/Linux/Satisfactory/startfactory.sh) as template.
+A game server needs some parameters to start up. The most common way to start is to pass this parameters to the binary is to use a start script. So let's take my [Satisfactory start script](https://github.com/thelamescriptkiddiemax/GameServer/blob/master/Docker/Linux/Satisfactory/startfactory.sh) as template.
 
 ```
 wget https://raw.githubusercontent.com/thelamescriptkiddiemax/GameServer/master/Docker/Linux/Satisfactory/startfactory.sh -outfile startfactory.sh
