@@ -7,3 +7,4 @@ Here you will find:
 ⚙️ Links  
 ⚙️ How To's  
 
+![Footer](https://github.com/dockrbyter/GameServer/blob/master/mediacontent/doky3.png?raw=true)
