@@ -7,6 +7,41 @@ Depending on where your server is located, you my have to perform some network c
 ## Data Persistence
 Game server usually consist of three parts: binaries, config files and savegames. Binaries are the program files of the game server, config files define how the server should run and a savegame is a file or a directory where you game and player states are stored. The binaries could easy restored with a new installation, but you will cry if you louse your configs and savegames. **SO MAKE SHURE YOU HAVE A BACKUP FOR THESE FILES!** Some Docker container will write their binaries on their Docker host, some will keep them inside the container. But all Docker containers will write some data on their host if you start the container correctly.
 
+## Data Structure
+Keep things clean! Store your files at locationas where you could find them in a month, or a year. Try to use patterns for your locations so thats allways clear where the stuff is... Here an example:
+
+```
+  /docker/
+          game1/
+                instance1/
+                           binaries/
+                           savedata/
+                           docker-compose.yml
+                instance2/
+                           binaries/
+                           savedata/
+                           docker-compose.yml
+          game2/
+                instance1/
+                           binaries/
+                           savedata/
+                           docker-compose.yml
+          game3/
+                instance1/
+                           binaries/
+                           savedata/
+                           docker-compose.yml
+                instance2/
+                           binaries/
+                           savedata/
+                           docker-compose.yml
+                instance3/
+                           binaries/
+                           savedata/
+                           docker-compose.yml
+```
+
+
 ## Settings / Mods
 It's nice to make a game server unique, so yould offer your players best experience in your worlds. For the best results you shuold always view the own wiki of the game you want to host. All my game servers including the Docker images are full mod compatible. Handle mods on Docker images just like on regular installations but inside the data directory you created for the container.
 
