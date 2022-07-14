@@ -46,7 +46,7 @@ Keep things clean! Store your files at locationas where you could find them in a
 It's nice to make a game server unique, so you could offer your players the best experience in your worlds. For the best results you shuold always view the own wiki of the game you want to host. All my game servers including the Docker images are full mod compatible. Handle mods on Docker images just like on regular installations but inside the data directory you created for the container.
 
 ### Mod Warning
-**Mods could always cause problems and my damge your savegame!** Bevore you enable a mod you should always read the comments from you download source. Does other admins run this mod flawless? Is the mod up to date? How often get this mod updates? consider these things. Best practise for mods:
+**Mods could always cause problems and my damge your savegame!** Bevore you enable a mod you should always read the comments from your download source. Does other admins run this mod flawless? Is the mod up to date? How often get this mod updates? Consider these things. Best practise for mods:
 1. Setup a new server and make shure its up to date
 2. Make your settings in the config files
 3. Install your mods
